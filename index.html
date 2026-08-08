@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For Spidey ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Dancing+Script:wght@600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ========== BACKGROUND HEARTS ========== -->
+    <div class="hearts-bg" id="heartsBg"></div>
+
+    <!-- ========== PAGE 1: SPLASH ========== -->
+    <div class="page active" id="page1">
+        <svg class="heart-outline" viewBox="0 0 100 100" width="80" height="80">
+            <path d="M50 88.8C50 88.8 5 55 5 30C5 15 15 5 30 5C40 5 47 12 50 18C53 12 60 5 70 5C85 5 95 15 95 30C95 55 50 88.8 50 88.8Z" fill="none" stroke="#ffb6c1" stroke-width="3" />
+        </svg>
+        <div class="loading-text">Loading...</div>
+    </div>
+
+    <!-- ========== PAGE 2: WELCOME ========== -->
+    <div class="page" id="page2">
+        <div class="welcome">Welcome back <span>🤍</span></div>
+        <div class="name">Spidey</div>
+        <div class="bubble" id="openBubble" onclick="goToPage(3)">
+            <a href="#">Open</a>
+        </div>
+    </div>
+
+    <!-- ========== PAGE 3: MESSAGES ========== -->
+    <div class="page" id="page3">
+        <div id="messagesContainer"></div>
+        <button id="continueBtn1" class="continue-btn" style="display:none;" onclick="goToPage(4)">Continue...</button>
+        <button class="back-btn" onclick="goToPage(2)">← Back</button>
+    </div>
+
+    <!-- ========== PAGE 4: GALLERY ========== -->
+    <div class="page" id="page4">
+        <div class="gallery-container" id="galleryContainer">
+            <div class="gallery-wrapper" id="galleryWrapper"></div>
+        </div>
+        <button id="continueBtn2" class="continue-btn" style="display:none;" onclick="goToPage(5)">Don’t click here</button>
+        <button class="back-btn" onclick="goToPage(3)">← Back</button>
+    </div>
+
+    <!-- ========== PAGE 5: REASONS ========== -->
+    <div class="page" id="page5">
+        <h2 class="page-title">🤍 10 Reasons Why I Love You</h2>
+        <div class="reasons-container" id="reasonsContainer"></div>
+        <button class="continue-btn" onclick="goToPage(6)">I told you not to</button>
+        <button class="back-btn" onclick="goToPage(4)">← Back</button>
+    </div>
+
+    <!-- ========== PAGE 6: COUNTDOWN ========== -->
+    <div class="page" id="page6">
+        <h2 class="page-title">🤍 Since We Met</h2>
+        <div class="countdown-container">
+            <div class="countdown-item"><span id="days">0</span> Days</div>
+            <div class="countdown-item"><span id="years">0</span> Years</div>
+            <div class="countdown-item"><span id="hours">0</span> Hours</div>
+        </div>
+        <button class="continue-btn" onclick="goToPage(65)">Continue</button>
+        <button class="back-btn" onclick="goToPage(5)">← Back</button>
+    </div>
+
+    <!-- ========== PAGE 65: SPOTIFY SONG ========== -->
+    <div class="page" id="page65">
+        <div class="card song-card">
+            <h2>🎵 Before we continue...</h2>
+            <p style="font-size:14px;color:#b0b0b0;margin:20px 0;">
+                Listen to this song first.<br />
+                It’s our song. 🤍
+            </p>
+            <a href="https://open.spotify.com/track/2mB8d0rN4Knc7L2aleWxMP?si=e66e8d8a170b4012" target="_blank" class="spotify-link" onclick="songOpened()">
+                🎧 Open on Spotify
+            </a>
+            <button id="continueAfterSong" class="continue-btn" style="display:none;margin-top:20px;" onclick="goToPage(7)">
+                Continue →
+            </button>
+            <button class="back-btn" onclick="goToPage(6)">← Back</button>
+        </div>
+    </div>
+
+    <!-- ========== PAGE 7: FINAL MESSAGE ========== -->
+    <div class="page" id="page7">
+        <div class="final-message">
+            <p>Hey, I just wanted to remind you how much I love you. 🤍
+
+You make me happier than you probably realize, and having you in my life means so much to me. I love your smile, your passion, the way you get excited talking about the things you love, and even the little things you probably don't notice about yourself.
+
+No matter what happens, I'll always be grateful that I met you. I hope you never forget how special you are to me.
+
+I love you so much. Take care of yourself for me. ❤️</p>
+        </div>
+        <button class="continue-btn" onclick="goToPage(8)">Nigga😛</button>
+        <button class="back-btn" onclick="goToPage(65)">← Back</button>
+    </div>
+
+    <!-- ========== PAGE 8: END ========== -->
+    <div class="page" id="page8">
+        <svg class="heart-outline end-heart" viewBox="0 0 100 100" width="100" height="100">
+            <path d="M50 88.8C50 88.8 5 55 5 30C5 15 15 5 30 5C40 5 47 12 50 18C53 12 60 5 70 5C85 5 95 15 95 30C95 55 50 88.8 50 88.8Z" fill="none" stroke="#ffb6c1" stroke-width="3" />
+        </svg>
+        <div class="end-text">To Be Continued... 💕</div>
+        <div class="end-sub">Forever & Always</div>
+        <button class="back-btn" onclick="goToPage(1)" style="margin-top:30px;">↺ Start Over</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
